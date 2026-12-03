@@ -1,0 +1,44 @@
+AI TRIP PLANNER | Rule-based travel recommendations
+Demo estimates from Delhi; not live prices or bookings.
+
+1. Plan a trip
+2. View saved trips
+3. Exit
+Choice: 1
+Budget per person (Rs): 10000
+Number of days (1-14): 3
+Preference (heritage/nature/beach/any): heritage
+
+RANKED RECOMMENDATIONS
+1. Agra | Rs 5250 | Score 79.0/100
+2. Jaipur | Rs 5700 | Score 77.2/100
+3. Amritsar | Rs 6000 | Score 76.0/100
+4. Udaipur | Rs 7950 | Score 68.2/100
+5. Rishikesh | Rs 5600 | Score 17.6/100
+6. Nainital | Rs 6700 | Score 13.2/100
+7. Shimla | Rs 7600 | Score 9.6/100
+Select destination number: 1
+
+TRIP PLAN: Agra
+Transport: Rs 800
+Stay: Rs 1600
+Food: Rs 1350
+Activities: Rs 1500
+Total: Rs 5250 | Remaining: Rs 4750
+Day 1: Taj Mahal
+Day 2: Agra Fort
+Day 3: Mehtab Bagh
+Save trip? (y/n): y
+Trip saved successfully.
+
+1. Plan a trip
+2. View saved trips
+3. Exit
+Choice: 2
+2026-11-29 16:55 | Agra | 3 days | Rs 5250
+
+1. Plan a trip
+2. View saved trips
+3. Exit
+Choice: 3
+Thank you!
