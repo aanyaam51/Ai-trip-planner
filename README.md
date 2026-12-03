@@ -3,8 +3,11 @@ A rule-based Python learning project for **2026CSAE100 – Computational Thinkin
 
 ## Team Members
 * **Divisha Singh** (`S26CSEU3617`) - [@DivishaSinghh](https://github.com/DivishaSinghh) - Team Leader & Project Integration
+* **Ishant Agarwal** (`S26CSEU2772`) - Python Development & Recommendation Logic
 * **Aanya Maurya** (`S26CSEU3615`) - [@aanyaam51](https://github.com/aanyaam51) - Destination Research & Budget Calculation
-
+* **Khaitan Saini** (`S26CSEU2735`) - Itinerary Generation & CSV Handling
+* **Piyush Sharma** (`S26CSEU2756`) - Testing, Input Validation & Documentation
+  
 ## Run Instructions
 1. Extract the folder and open it in VS Code or a terminal.
 2. Run the main application:
