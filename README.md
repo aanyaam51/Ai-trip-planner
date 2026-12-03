@@ -2,7 +2,7 @@
 A rule-based Python learning project for **2026CSAE100 – Computational Thinking and Programming** . Uses Python's standard library (`csv`, `datetime`) with no external APIs or packages.
 
 ## Team Members
-* **Divisha Singh** (`S26CSEU3617`) - [@DivishaSingh](https://github.com/DivishaSingh) - Team Leader & Project Integration
+* **Divisha Singh** (`S26CSEU3617`) - [@DivishaSinghh](https://github.com/DivishaSinghh) - Team Leader & Project Integration
 * **Aanya Maurya** (`S26CSEU3615`) - [@aanyaam51](https://github.com/aanyaam51) - Destination Research & Budget Calculation
 
 ## Run Instructions
