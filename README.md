@@ -3,7 +3,7 @@ A rule-based Python learning project for **2026CSAE100 – Computational Thinkin
 
 ## Team Members
 * **Divisha Singh** (`S26CSEU3617`) - [@DivishaSinghh](https://github.com/DivishaSinghh) - Team Leader & Project Integration
-* **Ishant Agarwal** (`S26CSEU2772`) - Python Development & Recommendation Logic
+* **Ishant Agarwal** (`S26CSEU2772`) - [@ishantagarwal2727](https://github.com/ishantagarwal2727) - Python Development & Recommendation Logic
 * **Aanya Maurya** (`S26CSEU3615`) - [@aanyaam51](https://github.com/aanyaam51) - Destination Research & Budget Calculation
 * **Khaitan Saini** (`S26CSEU2735`) - [@Khaitan42saini-glitch](https://github.com/Khaitan42saini-glitch) - Itinerary Generation & CSV Handling
 * **Piyush Sharma** (`S26CSEU2756`) - [@Piyushsharmaa-o516](https://github.com/Piysuhsharmaa-o516) - Testing, Input Validation & Documentation
