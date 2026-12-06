@@ -6,7 +6,7 @@ A rule-based Python learning project for **2026CSAE100 – Computational Thinkin
 * **Ishant Agarwal** (`S26CSEU2772`) - [@ishantagarwal2727](https://github.com/ishantagarwal2727) - Python Development & Recommendation Logic
 * **Aanya Maurya** (`S26CSEU3615`) - [@aanyaam51](https://github.com/aanyaam51) - Destination Research & Budget Calculation
 * **Khaitan Saini** (`S26CSEU2735`) - [@Khaitan42saini-glitch](https://github.com/Khaitan42saini-glitch) - Itinerary Generation & CSV Handling
-* **Piyush Sharma** (`S26CSEU2756`) - [@Piyushsharmaa-o516](https://github.com/Piysuhsharmaa-o516) - Testing, Input Validation & Documentation
+* **Piyush Sharma** (`S26CSEU2756`) - [@piyushsharmaa-o516](https://github.com/piysuhsharmaa-o516) - Testing, Input Validation & Documentation
   
 ## Run Instructions
 1. Extract the folder and open it in VS Code or a terminal.
